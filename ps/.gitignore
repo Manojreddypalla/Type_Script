@@ -1,0 +1,73 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript / build outputs
+dist/
+build/
+lib/
+out/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*.local
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+coverage-*.json
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Misc
+.cache/
+.next/
+.nuxt/
+.parcel-cache/
+**/.turbo/
+
+# Lockfiles (do not ignore package-lock.json or yarn.lock by default)
+# Ignore pnpm store files if using pnpm
+.pnp.cjs
+.pnp.js
+
+# Optional: local dev files
+local.env
+
+# JetBrains
+*.iml
+
+# Build artifacts from editors/IDEs
+*.class
+*.exe
+*.dll
+
+# Temporary files
+tmp/
+temp/
+
+# Intended for this project
+# keep package.json and lockfiles tracked
